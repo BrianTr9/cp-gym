@@ -1,0 +1,4 @@
+# Ignore supporting files and archives
+MoreBasic/
+*.zip
+.DS_Store
